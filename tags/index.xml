@@ -7,8 +7,36 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>&amp;copy; {year} Brian Plancher</copyright>
-    <lastBuildDate>Mon, 09 Nov 2026 00:00:03 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://a2r-lab.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>FPGA</title>
+      <link>https://a2r-lab.github.io/tags/fpga/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://a2r-lab.github.io/tags/fpga/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Hardware Acceleration</title>
+      <link>https://a2r-lab.github.io/tags/hardware-acceleration/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://a2r-lab.github.io/tags/hardware-acceleration/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>MPC</title>
+      <link>https://a2r-lab.github.io/tags/mpc/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://a2r-lab.github.io/tags/mpc/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Parallel Computing</title>
+      <link>https://a2r-lab.github.io/tags/parallel-computing/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://a2r-lab.github.io/tags/parallel-computing/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Model Predictive Control</title>
       <link>https://a2r-lab.github.io/tags/model-predictive-control/</link>
@@ -63,27 +91,6 @@
       <link>https://a2r-lab.github.io/tags/gpu/</link>
       <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
       <guid>https://a2r-lab.github.io/tags/gpu/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Hardware Acceleration</title>
-      <link>https://a2r-lab.github.io/tags/hardware-acceleration/</link>
-      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
-      <guid>https://a2r-lab.github.io/tags/hardware-acceleration/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>MPC</title>
-      <link>https://a2r-lab.github.io/tags/mpc/</link>
-      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
-      <guid>https://a2r-lab.github.io/tags/mpc/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Parallel Computing</title>
-      <link>https://a2r-lab.github.io/tags/parallel-computing/</link>
-      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
-      <guid>https://a2r-lab.github.io/tags/parallel-computing/</guid>
       <description></description>
     </item>
     <item>
@@ -217,13 +224,6 @@
       <link>https://a2r-lab.github.io/tags/semidefinite-programming/</link>
       <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
       <guid>https://a2r-lab.github.io/tags/semidefinite-programming/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>FPGA</title>
-      <link>https://a2r-lab.github.io/tags/fpga/</link>
-      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
-      <guid>https://a2r-lab.github.io/tags/fpga/</guid>
       <description></description>
     </item>
     <item>

@@ -7,14 +7,14 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>&amp;copy; {year} Brian Plancher</copyright>
-    <lastBuildDate>Tue, 08 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://a2r-lab.github.io/tags/fpga/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>AccelMPC: High-Rate, Low-Power FPGA-Accelerated Model Predictive Control for Tiny Drones</title>
       <link>https://a2r-lab.github.io/publication/accelmpc/</link>
-      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://a2r-lab.github.io/publication/accelmpc/</guid>
-      <description>AccelMPC pairs a co-designed FPGA-accelerated alternating direction method of multipliers (ADMM)-based MPC solver with a custom 6g PCB, providing high-bandwidth communication for deployment on a 35g Crazyflie. Hardware experiments demonstrate 1 kHz onboard constrained MPC with dynamic obstacles, up to 15.6x faster solve times and 195.4x improvement in energy-delay product over state-of-the-art embedded microcontroller-based solvers, all while scaling to optimization problems with over 20,000 optimization variables and a comparable number of constraints. We release our PCB design files, firmware, and FPGA solver code open source.</description>
+      <description>AccelMPC pairs a co-designed FPGA-accelerated alternating direction method of multipliers (ADMM)-based MPC solver with a custom 6g PCB, providing high-bandwidth communication for deployment on a 35g Crazyflie.  AccelMPC provides solve times as much as 1.35x to 36.7x faster and energy-delay products as much as 1.96x to 1181x lower than state-of-the-art FPGA and MCU baselines, respectively. It also scales to problems with more than 28,000 variables and a comparable number of constraints. Hardware experiments demonstrate 1kHz onboard constrained MPC with dynamic obstacles at less than 1W of compute power.</description>
     </item>
     <item>
       <title>Hardware-Algorithm Co-Design for Real-Time Linear Model Predictive Control: FPGA Implementation and Deployment on a Resource-Constrained Quadrotor</title>
